@@ -6,6 +6,6 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Explicación del proyecto](/proyecto.md)
 
-[Estructura del proyecto](/Estructura del proyecto.md)
+[Estructura del proyecto](/Estructura.md)
 
 [Proyecto](/proyecto.md)
